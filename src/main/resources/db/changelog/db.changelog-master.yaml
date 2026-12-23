@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/changes/001-init-ledger-schema.sql
+  - include:
+      file: db/changelog/changes/002-add-reconciliation-views.sql
+  - include:
+      file: db/changelog/changes/003-add-concurrency-and-indexes.sql
